@@ -1,0 +1,11 @@
+YMOR V3.7.4.1 — PETUNJUK UPLOAD MANUAL
+
+1. Ekstrak paket YMOR-GITHUB-MANUAL-V3.7.4.1-FIX.zip.
+2. Buka repository GitHub YMOR.
+3. Hapus file source lama bernama Ymor-Android-Project.zip dari root repository, lalu Commit.
+4. Upload file Ymor-Android-Project.zip dari paket baru ke root repository, lalu Commit.
+5. Workflow lama tetap dipakai. Jika repository belum memiliki workflow, buat/unggah pada jalur .github/workflows/build-apk.yml dengan isi file build-apk.yml yang disertakan.
+6. Buka Actions → Build Ymor APK → Run workflow.
+7. Jika gagal, unduh log build terbaru dan kirim untuk diperiksa.
+
+Jangan mengunggah ZIP manual luar sebagai satu ZIP ke repository. Yang diunggah ke root repository adalah Ymor-Android-Project.zip.

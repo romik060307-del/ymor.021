@@ -1,0 +1,8 @@
+--- a/androidApp/src/main/kotlin/com/metrolist/android/ui/poster/YmorVideoEditor.kt
++++ b/androidApp/src/main/kotlin/com/metrolist/android/ui/poster/YmorVideoEditor.kt
+@@
+-import androidx.media3.effect.OverlaySettings
++import androidx.media3.common.OverlaySettings
+@@
+-fun YmorVideoEditor(onDismiss: () -> Unit, initialSong: PosterSong? = null) {
++internal fun YmorVideoEditor(onDismiss: () -> Unit, initialSong: PosterSong? = null) {
